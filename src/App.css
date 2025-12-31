@@ -1,0 +1,369 @@
+/* RESET DASAR */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ROOT FONT */
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue',
+    sans-serif;
+}
+
+/* LANDING PAGE */
+.landing-container {
+  /* min-height: 100vh; */
+  width: 100%;
+  background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+  padding: clamp(24px, 4vw, 64px);
+
+  /* HAPUS flex-center */
+  display: block;
+}
+
+.landing-content {
+  width: 100%;
+  max-width: none;        /* penting */
+  margin: 0 auto;         /* center secara natural */
+  background-color: #ffffff;
+
+  padding: clamp(24px, 4vw, 72px);
+  border-radius: clamp(16px, 2vw, 24px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* TYPOGRAPHY */
+.landing-title {
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  font-weight: 700;
+  color: #1b5e20;
+  margin-bottom: 20px;
+}
+
+.landing-description {
+  font-size: clamp(0.95rem, 2.5vw, 1rem);
+  color: #4f6f52;
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+/* BUTTON AREA */
+.landing-buttons {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* BUTTON BASE */
+.btn {
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  min-width: 150px;
+  text-align: center;
+}
+
+/* BUTTON VARIANT */
+.btn-primary {
+  background-color: #2e7d32;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #1b5e20;
+}
+
+.btn-outline {
+  border: 2px solid #2e7d32;
+  color: #2e7d32;
+}
+
+.btn-outline:hover {
+  background-color: #2e7d32;
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background-color: #a5d6a7;
+  color: #1b5e20;
+}
+
+.btn-secondary:hover {
+  background-color: #81c784;
+}
+
+/* ========================= */
+/* RESPONSIVE BREAKPOINTS    */
+/* ========================= */
+
+/* TABLET */
+@media (max-width: 768px) {
+  .landing-content {
+    padding: 40px 32px;
+  }
+
+  .landing-buttons {
+    gap: 12px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .landing-content {
+    padding: 32px 20px;
+    border-radius: 16px;
+  }
+
+  .landing-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar-menu {
+    display: none;
+  }
+
+  .navbar-login {
+    padding: 10px 18px;
+  }
+}
+
+/* RESPONSIVE FOOTER */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-logo-right {
+    display: none;
+  }
+}
+
+@media (max-width: 500px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-slide {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+}
+
+/* FOOTER */
+.footer {
+  width: 100%;
+  background-color: #1e2b3d;
+  color: #dce3ea;
+  padding: clamp(48px, 6vw, 80px) clamp(24px, 6vw, 96px) 24px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.footer-brand h3 {
+  color: #ffffff;
+  margin-top: 12px;
+}
+
+.footer-brand p {
+  color: #b7c3ce;
+  margin-top: 6px;
+  font-size: 0.95rem;
+}
+
+.footer-logo {
+  width: 48px;
+}
+
+.footer-links h4,
+.footer-social h4 {
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  display: block;
+  color: #b7c3ce;
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+.social-icons {
+  display: flex;
+  gap: 14px;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.footer-logo-right img {
+  width: 72px;
+  opacity: 0.9;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 48px;
+  padding-top: 16px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #b7c3ce;
+}
+
+/* NAVBAR */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #d0fbd4;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(12px, 2vw, 20px) clamp(20px, 4vw, 48px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* BRAND */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #1b5e20;
+}
+
+.navbar-brand img {
+  width: 40px;
+}
+
+/* MENU */
+.navbar-menu {
+  display: flex;
+  gap: clamp(20px, 3vw, 36px);
+}
+
+.navbar-menu a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #3e5f44;
+  position: relative;
+}
+
+.navbar-menu a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background-color: #2e7d32;
+  transition: width 0.3s ease;
+}
+
+.navbar-menu a:hover::after {
+  width: 100%;
+}
+
+/* LOGIN BUTTON */
+.navbar-login {
+  padding: 10px 22px;
+  font-size: 0.9rem;
+}
+
+/* HERO SLIDER */
+.hero {
+  width: 100%;
+  background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+}
+
+.hero-slide {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(48px, 8vw, 96px) clamp(20px, 4vw, 48px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(32px, 6vw, 64px);
+}
+
+/* TEXT */
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  color: #1b5e20;
+  margin-bottom: 16px;
+}
+
+.hero-text p {
+  font-size: clamp(1rem, 1.6vw, 1.1rem);
+  color: #3e5f44;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* IMAGE */
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: min(320px, 70%);
+  opacity: 0.95;
+}

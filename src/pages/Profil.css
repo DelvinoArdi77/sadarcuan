@@ -1,0 +1,117 @@
+.profile-page {
+  padding: 4rem 6%;
+  color: #0f3d2e;
+}
+
+/* HERO */
+.profile-hero {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.profile-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  background: rgba(46, 204, 113, 0.15);
+  color: #1e8449;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+/* CONTENT */
+.profile-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.profile-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.profile-card h3 {
+  margin-bottom: 1rem;
+}
+
+/* PROGRESS */
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #eaf5ef;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 0.75rem 0;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #2ecc71, #27ae60);
+  border-radius: 999px;
+}
+
+.progress-text {
+  font-size: 0.9rem;
+}
+
+/* QUIZ */
+.quiz-score {
+  margin-bottom: 0.5rem;
+}
+
+/* ACTION */
+.profile-action {
+  text-align: center;
+}
+
+.btn-logout {
+  padding: 12px 28px;
+  background: #e74c3c;
+  color: #fff;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn-logout:hover {
+  background: #c0392b;
+}
+
+/* INFOGRAFIS SINGLE */
+.profile-infographic-single {
+  margin: 3rem auto;
+  max-width: 1000px;
+  text-align: center;
+}
+
+.profile-infographic-single h3 {
+  margin-bottom: 0.5rem;
+  color: #1b5e20;
+}
+
+.profile-infographic-single p {
+  margin-bottom: 1.5rem;
+  color: #4f6f52;
+}
+
+/* IMAGE WRAPPER */
+.infographic-image-wrapper {
+  background: rgba(255, 255, 255, 0.8);
+  padding: clamp(16px, 4vw, 32px);
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* IMAGE RESPONSIVE */
+.infographic-image-wrapper img {
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  object-fit: contain;
+}
